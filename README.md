@@ -1,7 +1,7 @@
 # Alice in Borderland
 
 ## About the Series
-*Alice in Borderland* is one of my favorite series because it combines suspense, action, survival, and psychological challenges. The story follows people trapped in a dangerous world where they must participate in deadly games to survive.
+Alice in Borderland* is one of my favorite series because it combines suspense, action, survival, and psychological challenges. The story follows people trapped in a dangerous world where they must participate in deadly games to survive.
 
 ### Main Characters
 - Arisu
